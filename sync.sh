@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+export GIT_TERMINAL_PROMPT=0
 cd "$(dirname "$0")"
 
 if ! git remote get-url origin >/dev/null 2>&1; then
-  echo "No 'origin' remote configured yet. Run:"
-  echo "  cd ~/.gemini/config/skills && git remote add origin <YOUR_PRIVATE_REPO_URL> && git push -u origin main"
+  echo "No 'origin' remote configured."
   exit 1
 fi
 
